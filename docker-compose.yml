@@ -3,10 +3,10 @@ services:
     image: postgres:19
     environment:
       POSTGRES_DB: cc-db
-      POSTGRES_USER: ${CC_USUARIO:-cc}
-      POSTGRES_PASSWORD: ${CC_SENHA:-cc}
+      POSTGRES_USER: ${CC_DB_USUARIO:-cc}
+      POSTGRES_PASSWORD: ${CC_DB_SENHA:-cc}
     ports:
-      - "5432:5432"
+      - "${CC_DB_PORTA:-5432}:5432" # Porta da minha maquina :- Porta do Docker
     volumes:
       - dados_cc:/var/lib/postgresql
 
