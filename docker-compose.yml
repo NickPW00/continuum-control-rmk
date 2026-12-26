@@ -1,0 +1,14 @@
+services:
+  banco-continuum-control:
+    image: postgres:19
+    environment:
+      POSTGRES_DB: cc-db
+      POSTGRES_USER: ${CC_USUARIO:-cc}
+      POSTGRES_PASSWORD: ${CC_SENHA:-cc}
+    ports:
+      - "5432:5432"
+    volumes:
+      - dados_cc:/var/lib/postgresql
+
+volumes:
+  dados_cc:
