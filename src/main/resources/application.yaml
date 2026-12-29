@@ -1,6 +1,9 @@
 spring:
   application:
     name: continuum-control
+  jpa:
+    hibernate:
+      ddl-auto: update
   datasource:
     url: jdbc:postgresql://${CC_DB_HOST:localhost}:${CC_DB_PORTA:5432}/cc-db
     username: ${CC_DB_USUARIO:cc}
