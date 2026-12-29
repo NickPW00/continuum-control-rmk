@@ -1,0 +1,11 @@
+package com.example.continuum_control.dto;
+
+import com.example.continuum_control.model.enums.EspecialidadeAgente;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record AgenteRequest(
+        @NotBlank String nome,
+        @NotBlank String codigo,
+        @NotNull EspecialidadeAgente especialidade
+        ) {}
