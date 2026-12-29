@@ -6,8 +6,6 @@ import com.example.continuum_control.exception.ConflitoException;
 import com.example.continuum_control.exception.NaoEncontradoException;
 import com.example.continuum_control.model.entity.Agente;
 import com.example.continuum_control.repository.AgenteRepository;
-import org.hibernate.jdbc.Expectation;
-import org.springframework.data.domain.Example;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -39,5 +37,12 @@ public class AgenteService {
         Agente agente = agenteRepository.findById(id)
                 .orElseThrow(() -> new NaoEncontradoException("Agente com id " + id + " nao encontrado.")) ;
         return AgenteResponse.de(agente);
+    }
+
+    public List<AgenteResponse> listarTodos(){
+        return agenteRepository.findAll()
+                .stream()
+                .map(AgenteResponse::de)
+                .toList();
     }
 }
