@@ -36,4 +36,10 @@ public class AgenteController {
         URI endereco = URI.create("/agentes/" + criado.id());
         return ResponseEntity.created(endereco).body(criado); // Created faz mostrar codigo 201 e o endereco mostra o location
     }
+
+    @PutMapping("/{id}")
+    public AgenteResponse editar(@Valid @RequestBody AgenteRequest request, @PathVariable Long id){
+        return service.editar(request, id);
+
+    }
 }

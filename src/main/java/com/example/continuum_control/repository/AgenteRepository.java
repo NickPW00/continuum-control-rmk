@@ -8,4 +8,6 @@ import org.springframework.stereotype.Repository;
 public interface AgenteRepository extends JpaRepository<Agente, Long> {
 
     boolean existsByCodigo(String codigo);
+
+    boolean existsByCodigoAndIdNot(String codigo, Long id);
 }

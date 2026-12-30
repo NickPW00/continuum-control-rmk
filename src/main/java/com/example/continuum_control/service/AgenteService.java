@@ -35,14 +35,31 @@ public class AgenteService {
 
     public AgenteResponse buscar(Long id) {
         Agente agente = agenteRepository.findById(id)
-                .orElseThrow(() -> new NaoEncontradoException("Agente com id " + id + " nao encontrado.")) ;
+                .orElseThrow(() -> new NaoEncontradoException("Agente com id " + id + " nao encontrado."));
         return AgenteResponse.de(agente);
     }
 
-    public List<AgenteResponse> listarTodos(){
+    public List<AgenteResponse> listarTodos() {
         return agenteRepository.findAll()
                 .stream()
                 .map(AgenteResponse::de)
                 .toList();
+    }
+
+    public AgenteResponse editar(AgenteRequest agenteRequest, Long id) {
+        Agente agente = agenteRepository.findById(id)
+                .orElseThrow(() -> new NaoEncontradoException("Agente com id " + id + " nao encontrado."));
+
+        if(agenteRepository.existsByCodigoAndIdNot(agenteRequest.codigo(), id)){
+            throw new ConflitoException("Ja existe agente com o codigo informado");
+        }
+
+        agente.setNome(agenteRequest.nome());
+        agente.setCodigo(agenteRequest.codigo());
+        agente.setEspecialidade(agenteRequest.especialidade());
+
+        Agente salvo = agenteRepository.save(agente);
+
+        return AgenteResponse.de(salvo);
     }
 }
