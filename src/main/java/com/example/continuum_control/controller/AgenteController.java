@@ -2,6 +2,9 @@ package com.example.continuum_control.controller;
 
 import com.example.continuum_control.dto.AgenteRequest;
 import com.example.continuum_control.dto.AgenteResponse;
+import com.example.continuum_control.dto.NovaSituacaoRequest;
+import com.example.continuum_control.model.enums.agente.EspecialidadeAgente;
+import com.example.continuum_control.model.enums.agente.SituacaoAgente;
 import com.example.continuum_control.service.AgenteService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
@@ -26,8 +29,12 @@ public class AgenteController {
     }
 
     @GetMapping
-    public List<AgenteResponse> listar(){
-        return service.listarTodos();
+    public List<AgenteResponse> listarTodos(
+            @RequestParam(required = false) EspecialidadeAgente especialidade,
+            @RequestParam(required = false) SituacaoAgente situacao
+    )
+    {
+        return service.listarTodos(especialidade, situacao);
     }
 
     @PostMapping
@@ -40,6 +47,16 @@ public class AgenteController {
     @PutMapping("/{id}")
     public AgenteResponse editar(@Valid @RequestBody AgenteRequest request, @PathVariable Long id){
         return service.editar(request, id);
+    }
 
+    @PatchMapping("/{id}/situacao")
+    public AgenteResponse alterarSituacao(@Valid @RequestBody NovaSituacaoRequest request, @PathVariable Long id) {
+        return service.alterarSituacao(request, id);
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> remover(@PathVariable Long id){
+        service.remover(id);
+        return ResponseEntity.noContent().build();
     }
 }

@@ -1,7 +1,7 @@
 package com.example.continuum_control.model.entity;
 
-import com.example.continuum_control.model.enums.EspecialidadeAgente;
-import com.example.continuum_control.model.enums.SituacaoAgente;
+import com.example.continuum_control.model.enums.agente.EspecialidadeAgente;
+import com.example.continuum_control.model.enums.agente.SituacaoAgente;
 import jakarta.persistence.*;
 
 @Entity

@@ -1,8 +1,8 @@
 package com.example.continuum_control.dto;
 
 import com.example.continuum_control.model.entity.Agente;
-import com.example.continuum_control.model.enums.EspecialidadeAgente;
-import com.example.continuum_control.model.enums.SituacaoAgente;
+import com.example.continuum_control.model.enums.agente.EspecialidadeAgente;
+import com.example.continuum_control.model.enums.agente.SituacaoAgente;
 
 public record AgenteResponse(
         Long id,
