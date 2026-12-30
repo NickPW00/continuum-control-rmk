@@ -1,0 +1,675 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1798577482181
+  modified: 1798577482181
+  description: ""
+collection:
+  - url: http://localhost:8080/actuator
+    name: actuator
+    meta:
+      id: req_213796e05fef43b49c3fb6831a650953
+      created: 1798577499668
+      modified: 1798577525921
+      isPrivate: false
+      description: ""
+      sortKey: -1798577499668
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/actuator/health
+    name: actuator/health
+    meta:
+      id: req_6bcc43e6248e4448ab4a8894168fba7a
+      created: 1798577538555
+      modified: 1798577545408
+      isPrivate: false
+      description: ""
+      sortKey: -1798577499618
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - name: agentes
+    meta:
+      id: fld_8db5297c94e2417ba40d673278675688
+      created: 1798577726910
+      modified: 1798577733622
+      sortKey: -1798577499368
+      description: ""
+    children:
+      - url: http://localhost:8080/agentes
+        name: Listar Agentes
+        meta:
+          id: req_5ecb87da5fd04aab8e20ebfddd0b756e
+          created: 1798577560588
+          modified: 1798637905167
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889722
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes/1
+        name: Buscar Agente com Id
+        meta:
+          id: req_4528b4c0e0064fd588aa65e7b530939b
+          created: 1798577578718
+          modified: 1798637906556
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889672
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes
+        name: Criar Agente
+        meta:
+          id: req_dc2810d7bf2246be864b525b449be0de
+          created: 1798577594495
+          modified: 1798642457128
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889647
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome":"Joaquin",
+            	"codigo":"AG-100",
+            	"especialidade": "SOCIOLOGIA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes/2
+        name: Editar Agente
+        meta:
+          id: req_a5405eff0e344904aa8fcfa9bba220a5
+          created: 1798638011877
+          modified: 1798638089111
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889634.5
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome":"Pedro Paiva",
+            	"codigo":"AG-010",
+            	"especialidade": "CIENCIA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes/5/situacao
+        name: Mudar Situacao de Agente para SUSPENSO
+        meta:
+          id: req_2bea37391dbe4691bc18233cdc6df852
+          created: 1798640755049
+          modified: 1798646003797
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889630.5938
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"situacao": "SUSPENSO"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes/1/situacao
+        name: Mudar Situacao de Agente para DISPONIVEL
+        meta:
+          id: req_b80e983daf51425d98d02c653c2ef3f8
+          created: 1798640919630
+          modified: 1798640955387
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889631.375
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"situacao": "DISPONIVEL"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes/1/situacao
+        name: Mudar Situacao de Agente para INATIVO
+        meta:
+          id: req_c7daa7a929fc43389da057cc38f82b48
+          created: 1798640928506
+          modified: 1798640949811
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889629.8125
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"situacao": "INATIVO"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes/3
+        name: Deletar Agente com Id
+        meta:
+          id: req_d9930f68b24b4845a06212609094d937
+          created: 1798642492012
+          modified: 1798642624375
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889625.9062
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes?situacao=SUSPENSO
+        name: Listar Agentes por Situacao
+        meta:
+          id: req_7e7121005aa84fd59caa48055a2b41ad
+          created: 1798646018411
+          modified: 1798646030738
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889697
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/agentes?especialidade=ENGENHARIA
+        name: Listar Agentes por Especificacao
+        meta:
+          id: req_08ec2fff7b6f4450b7b112ab252da889
+          created: 1798646106569
+          modified: 1798646150947
+          isPrivate: false
+          description: ""
+          sortKey: -1798637889684.5
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - name: ERROS POST
+        meta:
+          id: fld_022488696dcb44a09d6c2df2ea4436cb
+          created: 1798637861955
+          modified: 1798637861955
+          sortKey: -1798637861955
+          description: ""
+        children:
+          - url: http://localhost:8080/agentes
+            name: (ERRO 400) Criar Agente sem Nome
+            meta:
+              id: req_fb5bf1c096d34db98607c7f46c406183
+              created: 1798578059261
+              modified: 1798637874028
+              isPrivate: false
+              description: ""
+              sortKey: -1798637871571
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome":"  ",
+                	"codigo":"AG-008",
+                	"especialidade": "ENGENHARIA"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes
+            name: (ERRO 409) Criar Agente Com Codigo Duplicado
+            meta:
+              id: req_08a4f92efec045279363212c509f1f0b
+              created: 1798578118511
+              modified: 1798637876025
+              isPrivate: false
+              description: ""
+              sortKey: -1798637871371
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome":"Nicholas",
+                	"codigo":"AG-007",
+                	"especialidade": "ENGENHARIA"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes
+            name: (ERRO 400) Criar Agente com Espec. Inexistente
+            meta:
+              id: req_69a42eab1644434d8eba2bd6dbd5f0a9
+              created: 1798578173884
+              modified: 1798637871516
+              isPrivate: false
+              description: ""
+              sortKey: -1798637871471
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome":"Nicholas",
+                	"codigo":"AG-007",
+                	"especialidade": "MEDICINA"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: ERROS GET
+        meta:
+          id: fld_3477cf83ef4544fe9c8303397e49e75d
+          created: 1798637889622
+          modified: 1798637889622
+          sortKey: -1798637889622
+          description: ""
+        children:
+          - url: http://localhost:8080/agentes/0
+            name: (ERRO 404) Buscar Agente com Id
+            meta:
+              id: req_ac0e610dceb048078b7da0298d3a1e3f
+              created: 1798577996859
+              modified: 1798637897508
+              isPrivate: false
+              description: ""
+              sortKey: -1798637895507
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes/abc
+            name: (ERRO 400) Buscar Agente com Valor Invalido
+            meta:
+              id: req_54072e86cad54bd79df1a4a8cd466442
+              created: 1798582905768
+              modified: 1798637895662
+              isPrivate: false
+              description: ""
+              sortKey: -1798637895607
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes
+            name: (ERRO 500) Erro Inesperado
+            meta:
+              id: req_bd3085f3262240c7898ecb87ecabc5a9
+              created: 1798583618323
+              modified: 1798637899252
+              isPrivate: false
+              description: ""
+              sortKey: -1798637895407
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes?especialidade=ABC
+            name: (ERRO 400) Listar Agentes por EspecificacaO DE MANEIRA ERRADA
+            meta:
+              id: req_35cc0c1be97c4018b3381d8c2808a1ea
+              created: 1798646193885
+              modified: 1798646274107
+              isPrivate: false
+              description: ""
+              sortKey: -1798637895307
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes?especialidade=ENGENHARIA&situacao=INATIVO
+            name: (ERRO 400) Listar Agentes por Especificacao e Situacao
+            meta:
+              id: req_28a1c285cd9d4cc2822ed410f2ddb819
+              created: 1798646231589
+              modified: 1798646277681
+              isPrivate: false
+              description: ""
+              sortKey: -1798637895207
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: ERROS PUT
+        meta:
+          id: fld_7fe9b619cc364ae193e44d7cdced1e0f
+          created: 1798637920021
+          modified: 1798637998089
+          sortKey: -1798637861855
+          description: ""
+        children:
+          - url: http://localhost:8080/agentes/2
+            name: (ERRO 409) Editar Agente de Cod Existente
+            meta:
+              id: req_75a698462a4a40fc84411e9309c18e40
+              created: 1798638069527
+              modified: 1798640990665
+              isPrivate: false
+              description: ""
+              sortKey: -1798640987944
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome":"Nicholas",
+                	"codigo":"AG-007",
+                	"especialidade": "ENGENHARIA"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes/999
+            name: (ERRO 404) Editar Agente Inexistente
+            meta:
+              id: req_df425823cb9f4565b08ba5cd07afa41e
+              created: 1798638228999
+              modified: 1798640989471
+              isPrivate: false
+              description: ""
+              sortKey: -1798640987844
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome":"Nicholas",
+                	"codigo":"AG-007",
+                	"especialidade": "ENGENHARIA"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes/1
+            name: (ERRO 404) Editar Agente com campo incorreto
+            meta:
+              id: req_34f0753c6d864ba39e140e24cba923cb
+              created: 1798638268730
+              modified: 1798640987825
+              isPrivate: false
+              description: ""
+              sortKey: -1798640987744
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome":" ",
+                	"codigo":"AG-007",
+                	"especialidade": "ENGENHARIA"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: ERROS PATCH
+        meta:
+          id: fld_2f891639923f46658d350165e22aec50
+          created: 1798641009309
+          modified: 1798641154289
+          sortKey: -1798637861755
+          description: ""
+        children:
+          - url: http://localhost:8080/agentes/1/situacao
+            name: (ERRO 409) Mudar Situacao de Agente para EM_MISSAO
+            meta:
+              id: req_2457b5f850d24e81b85bf73c7c336b9c
+              created: 1798641041488
+              modified: 1798641156896
+              isPrivate: false
+              description: ""
+              sortKey: -1798641156824
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"situacao": "EM_MISSAO"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes/999/situacao
+            name: (ERRO 404) Mudar Situacao de Agente Inexistente
+            meta:
+              id: req_df7564dbdb82433a8551c776ab16ceae
+              created: 1798641082947
+              modified: 1798641178008
+              isPrivate: false
+              description: ""
+              sortKey: -1798641156874
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"situacao": "DISPONIVEL"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/agentes/999/situacao
+            name: (ERRO 400) Mudar Situacao com Body Vazio
+            meta:
+              id: req_1056e8636b42427eaf478b2c507c88b0
+              created: 1798641135152
+              modified: 1798641174777
+              isPrivate: false
+              description: ""
+              sortKey: -1798641156924
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: "{}"
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1798577491151
+    modified: 1798577491151
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1798577491130
+    modified: 1798577491130
+    isPrivate: false

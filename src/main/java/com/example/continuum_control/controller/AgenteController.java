@@ -1,14 +1,16 @@
 package com.example.continuum_control.controller;
 
-import com.example.continuum_control.dto.AgenteRequest;
-import com.example.continuum_control.dto.AgenteResponse;
-import com.example.continuum_control.dto.NovaSituacaoRequest;
+import com.example.continuum_control.dto.agente.AgenteRequest;
+import com.example.continuum_control.dto.agente.AgenteResponse;
+import com.example.continuum_control.dto.agente.NovaSituacaoRequest;
 import com.example.continuum_control.model.enums.agente.EspecialidadeAgente;
 import com.example.continuum_control.model.enums.agente.SituacaoAgente;
 import com.example.continuum_control.service.AgenteService;
 import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
 
 import java.net.URI;
 import java.util.List;
@@ -34,6 +36,9 @@ public class AgenteController {
             @RequestParam(required = false) SituacaoAgente situacao
     )
     {
+        if (situacao != null && especialidade != null){
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Use um filtro por vez.");
+        }
         return service.listarTodos(especialidade, situacao);
     }
 

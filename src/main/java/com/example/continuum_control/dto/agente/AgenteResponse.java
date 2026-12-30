@@ -1,4 +1,4 @@
-package com.example.continuum_control.dto;
+package com.example.continuum_control.dto.agente;
 
 import com.example.continuum_control.model.entity.Agente;
 import com.example.continuum_control.model.enums.agente.EspecialidadeAgente;
