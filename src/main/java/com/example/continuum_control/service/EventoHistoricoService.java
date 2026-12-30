@@ -1,14 +1,9 @@
 package com.example.continuum_control.service;
 
-
-import com.example.continuum_control.dto.agente.NovaSituacaoRequest;
 import com.example.continuum_control.dto.eventoHistorico.EventoHistoricoRequest;
 import com.example.continuum_control.dto.eventoHistorico.EventoHistoricoResponse;
-import com.example.continuum_control.exception.ConflitoException;
 import com.example.continuum_control.exception.NaoEncontradoException;
-import com.example.continuum_control.model.entity.Agente;
 import com.example.continuum_control.model.entity.EventoHistorico;
-import com.example.continuum_control.model.enums.agente.SituacaoAgente;
 import com.example.continuum_control.model.enums.eventoHistorico.Importancia;
 import com.example.continuum_control.repository.EventoHistoricoRepository;
 import org.springframework.stereotype.Service;
