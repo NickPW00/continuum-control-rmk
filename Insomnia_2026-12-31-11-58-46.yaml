@@ -1,16 +1,16 @@
 type: collection.insomnia.rest/5.0
 schema_version: "5.1"
-name: Scratch Pad
+name: Requisicoes continuum control RMK
 meta:
-  id: wrk_scratchpad
-  created: 1798577482181
-  modified: 1798577482181
+  id: wrk_2fe46bb254c64ed1a9dd3f5ffce30ede
+  created: 1798724883161
+  modified: 1798724916846
   description: ""
 collection:
   - url: http://localhost:8080/actuator
     name: actuator
     meta:
-      id: req_213796e05fef43b49c3fb6831a650953
+      id: req_00fba1e76646441690cd6e175d7f4565
       created: 1798577499668
       modified: 1798577525921
       isPrivate: false
@@ -28,9 +28,9 @@ collection:
   - url: http://localhost:8080/actuator/health
     name: actuator/health
     meta:
-      id: req_6bcc43e6248e4448ab4a8894168fba7a
+      id: req_37d83d4e74bf416ebbc6eb8adbb003d5
       created: 1798577538555
-      modified: 1798577545408
+      modified: 1798724890695
       isPrivate: false
       description: ""
       sortKey: -1798577499618
@@ -45,7 +45,7 @@ collection:
       rebuildPath: true
   - name: agentes
     meta:
-      id: fld_8db5297c94e2417ba40d673278675688
+      id: fld_61182a59ec284a4ebbe54a4e5d515fa2
       created: 1798577726910
       modified: 1798577733622
       sortKey: -1798577499368
@@ -54,9 +54,9 @@ collection:
       - url: http://localhost:8080/agentes
         name: Listar Agentes
         meta:
-          id: req_5ecb87da5fd04aab8e20ebfddd0b756e
+          id: req_bbda02532bca4590adbfe617f3f0e0fb
           created: 1798577560588
-          modified: 1798637905167
+          modified: 1798725963853
           isPrivate: false
           description: ""
           sortKey: -1798637889722
@@ -72,7 +72,7 @@ collection:
       - url: http://localhost:8080/agentes/1
         name: Buscar Agente com Id
         meta:
-          id: req_4528b4c0e0064fd588aa65e7b530939b
+          id: req_d9646933cca44d0288fba7a03703a8b8
           created: 1798577578718
           modified: 1798637906556
           isPrivate: false
@@ -90,7 +90,7 @@ collection:
       - url: http://localhost:8080/agentes
         name: Criar Agente
         meta:
-          id: req_dc2810d7bf2246be864b525b449be0de
+          id: req_c614e03272f84d5d89cb1140237c4ff7
           created: 1798577594495
           modified: 1798642457128
           isPrivate: false
@@ -119,7 +119,7 @@ collection:
       - url: http://localhost:8080/agentes/2
         name: Editar Agente
         meta:
-          id: req_a5405eff0e344904aa8fcfa9bba220a5
+          id: req_e00357b22bc043cdb096397e80bd89f4
           created: 1798638011877
           modified: 1798638089111
           isPrivate: false
@@ -148,7 +148,7 @@ collection:
       - url: http://localhost:8080/agentes/5/situacao
         name: Mudar Situacao de Agente para SUSPENSO
         meta:
-          id: req_2bea37391dbe4691bc18233cdc6df852
+          id: req_79e41aeb918d414e805136a5ef7f5f85
           created: 1798640755049
           modified: 1798646003797
           isPrivate: false
@@ -175,7 +175,7 @@ collection:
       - url: http://localhost:8080/agentes/1/situacao
         name: Mudar Situacao de Agente para DISPONIVEL
         meta:
-          id: req_b80e983daf51425d98d02c653c2ef3f8
+          id: req_0e7325fba51341b2bdc40b0ddeb1e9e5
           created: 1798640919630
           modified: 1798640955387
           isPrivate: false
@@ -202,7 +202,7 @@ collection:
       - url: http://localhost:8080/agentes/1/situacao
         name: Mudar Situacao de Agente para INATIVO
         meta:
-          id: req_c7daa7a929fc43389da057cc38f82b48
+          id: req_273e34a813d44c79beeda5668d5f6e39
           created: 1798640928506
           modified: 1798640949811
           isPrivate: false
@@ -229,7 +229,7 @@ collection:
       - url: http://localhost:8080/agentes/3
         name: Deletar Agente com Id
         meta:
-          id: req_d9930f68b24b4845a06212609094d937
+          id: req_e6e5517cbbe441018a236fefe2bb2b09
           created: 1798642492012
           modified: 1798642624375
           isPrivate: false
@@ -247,7 +247,7 @@ collection:
       - url: http://localhost:8080/agentes?situacao=SUSPENSO
         name: Listar Agentes por Situacao
         meta:
-          id: req_7e7121005aa84fd59caa48055a2b41ad
+          id: req_396a89215ad64e5cb3105353023af137
           created: 1798646018411
           modified: 1798646030738
           isPrivate: false
@@ -265,7 +265,7 @@ collection:
       - url: http://localhost:8080/agentes?especialidade=ENGENHARIA
         name: Listar Agentes por Especificacao
         meta:
-          id: req_08ec2fff7b6f4450b7b112ab252da889
+          id: req_cb2d0676b19448fa83d7a7c01e4a62ca
           created: 1798646106569
           modified: 1798646150947
           isPrivate: false
@@ -282,7 +282,7 @@ collection:
           rebuildPath: true
       - name: ERROS POST
         meta:
-          id: fld_022488696dcb44a09d6c2df2ea4436cb
+          id: fld_4ac352ce168a467895e369a22440417c
           created: 1798637861955
           modified: 1798637861955
           sortKey: -1798637861955
@@ -291,7 +291,7 @@ collection:
           - url: http://localhost:8080/agentes
             name: (ERRO 400) Criar Agente sem Nome
             meta:
-              id: req_fb5bf1c096d34db98607c7f46c406183
+              id: req_4bbb3306ebfc42a3b583c656aa9f907b
               created: 1798578059261
               modified: 1798637874028
               isPrivate: false
@@ -320,7 +320,7 @@ collection:
           - url: http://localhost:8080/agentes
             name: (ERRO 409) Criar Agente Com Codigo Duplicado
             meta:
-              id: req_08a4f92efec045279363212c509f1f0b
+              id: req_84b3b9e141f0468788ea96ff201f5960
               created: 1798578118511
               modified: 1798637876025
               isPrivate: false
@@ -349,7 +349,7 @@ collection:
           - url: http://localhost:8080/agentes
             name: (ERRO 400) Criar Agente com Espec. Inexistente
             meta:
-              id: req_69a42eab1644434d8eba2bd6dbd5f0a9
+              id: req_57a84cea327343628c835d543dbf9161
               created: 1798578173884
               modified: 1798637871516
               isPrivate: false
@@ -377,7 +377,7 @@ collection:
               rebuildPath: true
       - name: ERROS GET
         meta:
-          id: fld_3477cf83ef4544fe9c8303397e49e75d
+          id: fld_942a8242bcaa417e8e11f97fc123b23f
           created: 1798637889622
           modified: 1798637889622
           sortKey: -1798637889622
@@ -386,7 +386,7 @@ collection:
           - url: http://localhost:8080/agentes/0
             name: (ERRO 404) Buscar Agente com Id
             meta:
-              id: req_ac0e610dceb048078b7da0298d3a1e3f
+              id: req_e6d333016cfe4590ac27dd3c079131b2
               created: 1798577996859
               modified: 1798637897508
               isPrivate: false
@@ -404,7 +404,7 @@ collection:
           - url: http://localhost:8080/agentes/abc
             name: (ERRO 400) Buscar Agente com Valor Invalido
             meta:
-              id: req_54072e86cad54bd79df1a4a8cd466442
+              id: req_032b1e9a8b814acc96f09438f58ac5b7
               created: 1798582905768
               modified: 1798637895662
               isPrivate: false
@@ -422,7 +422,7 @@ collection:
           - url: http://localhost:8080/agentes
             name: (ERRO 500) Erro Inesperado
             meta:
-              id: req_bd3085f3262240c7898ecb87ecabc5a9
+              id: req_a0d50ac4e700498db48c64c9bdd95d33
               created: 1798583618323
               modified: 1798637899252
               isPrivate: false
@@ -446,7 +446,7 @@ collection:
           - url: http://localhost:8080/agentes?especialidade=ABC
             name: (ERRO 400) Listar Agentes por EspecificacaO DE MANEIRA ERRADA
             meta:
-              id: req_35cc0c1be97c4018b3381d8c2808a1ea
+              id: req_2d6fd224791140599fd3862deb7e2150
               created: 1798646193885
               modified: 1798646274107
               isPrivate: false
@@ -464,7 +464,7 @@ collection:
           - url: http://localhost:8080/agentes?especialidade=ENGENHARIA&situacao=INATIVO
             name: (ERRO 400) Listar Agentes por Especificacao e Situacao
             meta:
-              id: req_28a1c285cd9d4cc2822ed410f2ddb819
+              id: req_90426ce4d3924c729106063ceb99be5d
               created: 1798646231589
               modified: 1798646277681
               isPrivate: false
@@ -481,7 +481,7 @@ collection:
               rebuildPath: true
       - name: ERROS PUT
         meta:
-          id: fld_7fe9b619cc364ae193e44d7cdced1e0f
+          id: fld_ef94dc612b8f40279609d2c407f73ff7
           created: 1798637920021
           modified: 1798637998089
           sortKey: -1798637861855
@@ -490,7 +490,7 @@ collection:
           - url: http://localhost:8080/agentes/2
             name: (ERRO 409) Editar Agente de Cod Existente
             meta:
-              id: req_75a698462a4a40fc84411e9309c18e40
+              id: req_2ccea2d1c28947b8a9d7c064fcc51855
               created: 1798638069527
               modified: 1798640990665
               isPrivate: false
@@ -519,7 +519,7 @@ collection:
           - url: http://localhost:8080/agentes/999
             name: (ERRO 404) Editar Agente Inexistente
             meta:
-              id: req_df425823cb9f4565b08ba5cd07afa41e
+              id: req_270eafd4759e44d29853e80df8ed85ff
               created: 1798638228999
               modified: 1798640989471
               isPrivate: false
@@ -548,7 +548,7 @@ collection:
           - url: http://localhost:8080/agentes/1
             name: (ERRO 404) Editar Agente com campo incorreto
             meta:
-              id: req_34f0753c6d864ba39e140e24cba923cb
+              id: req_eaa329e42e0b42778bc237fb9dce451d
               created: 1798638268730
               modified: 1798640987825
               isPrivate: false
@@ -576,7 +576,7 @@ collection:
               rebuildPath: true
       - name: ERROS PATCH
         meta:
-          id: fld_2f891639923f46658d350165e22aec50
+          id: fld_7d0cd3cd901841ab9f3cec9cc4769007
           created: 1798641009309
           modified: 1798641154289
           sortKey: -1798637861755
@@ -585,7 +585,7 @@ collection:
           - url: http://localhost:8080/agentes/1/situacao
             name: (ERRO 409) Mudar Situacao de Agente para EM_MISSAO
             meta:
-              id: req_2457b5f850d24e81b85bf73c7c336b9c
+              id: req_ed0cc01475d54ee59ff629a9a824641e
               created: 1798641041488
               modified: 1798641156896
               isPrivate: false
@@ -612,7 +612,7 @@ collection:
           - url: http://localhost:8080/agentes/999/situacao
             name: (ERRO 404) Mudar Situacao de Agente Inexistente
             meta:
-              id: req_df7564dbdb82433a8551c776ab16ceae
+              id: req_3970784eac884dc0980e174d22f3d035
               created: 1798641082947
               modified: 1798641178008
               isPrivate: false
@@ -639,7 +639,7 @@ collection:
           - url: http://localhost:8080/agentes/999/situacao
             name: (ERRO 400) Mudar Situacao com Body Vazio
             meta:
-              id: req_1056e8636b42427eaf478b2c507c88b0
+              id: req_2dc011b633b7439ea99d51010a7181ac
               created: 1798641135152
               modified: 1798641174777
               isPrivate: false
@@ -660,16 +660,371 @@ collection:
                 send: true
                 store: true
               rebuildPath: true
+  - name: eventos
+    meta:
+      id: fld_84013bfc70e144969ba99518ca3c3824
+      created: 1798725912248
+      modified: 1798725922549
+      sortKey: -1798577499268
+      description: ""
+    children:
+      - url: http://localhost:8080/eventos
+        name: Criando Evento
+        meta:
+          id: req_31d38f65dee24e5a8172fab65c7d34cb
+          created: 1798725954118
+          modified: 1798727847985
+          isPrivate: false
+          description: ""
+          sortKey: -1798725954118
+        method: POST
+        body:
+          mimeType: application/json
+          text: >-
+            {
+              "acontecimento": "Queda do Muro de Berlim",
+              "descricao": "Abertura da fronteira entre Berlim Oriental e Ocidental.",
+              "data": "1989-11-09",
+              "localizacao": "Berlim, Alemanha",
+              "importancia": "ALTA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos
+        name: (ERRO 400)Criando Evento sem descricao
+        meta:
+          id: req_0bdb72b5e7e0482ca13114e9b3680ce0
+          created: 1798726212378
+          modified: 1798727285772
+          isPrivate: false
+          description: ""
+          sortKey: -1798683555521
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"acontecimento":"Ano novo de 2027 do Nicholas",
+            	"descricao": "",
+            	"data":"2026-12-31",
+            	"localizacao": "Bangu, Rio de Janiero, Brasil",
+            	"importancia": "ALTA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos
+        name: (ERRO 400)Criando Evento com titulo grande
+        meta:
+          id: req_3ab6c53f23d043038a64696a9f5be4a4
+          created: 1798726245431
+          modified: 1798726353759
+          isPrivate: false
+          description: ""
+          sortKey: -1798662356222.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: >-
+            {
+            	"acontecimento":"Ano novo de 2027 do Nicholas que está fazendo as coisas de pouco a pouco e esta aprendendo muito mas o tempo esta passando mais rapido do que ele estava esperando e ele esta correndo contra o relogio e eu sei que ele consegura porque ele é muito capaz e muito inteligente e sabido das coisas meus deus termina logo essa desgraça nicholas porque não ta tando pra aguentar mais que o bagulho ta doido e doido mesmo, quando que dará 255 caracteres ??",
+            	"descricao": "Lero",
+            	"data":"2026-12-31",
+            	"localizacao": "Bangu, Rio de Janiero, Brasil",
+            	"importancia": "ALTA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos?inicio=2025-12-30&fim=2027-12-30
+        name: Consultar entre periodos
+        meta:
+          id: req_6424b6169a9c42a1aebcaf23e3445454
+          created: 1798726735025
+          modified: 1798727977339
+          isPrivate: false
+          description: ""
+          sortKey: -1798694155170.25
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos?fim=2027-12-30
+        name: (ERRO 400) Consultar entre periodos faltando inicio
+        meta:
+          id: req_1ad5271c7fd74b63848bc24ce4fceb2e
+          created: 1798726966268
+          modified: 1798726995370
+          isPrivate: false
+          description: ""
+          sortKey: -1798646456748.625
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos?inicio=2025-12-30
+        name: (ERRO 400) Consultar entre periodos faltando fim
+        meta:
+          id: req_0f048359243a431681b417488d46db7f
+          created: 1798726983302
+          modified: 1798727012998
+          isPrivate: false
+          description: ""
+          sortKey: -1798643806836.3125
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos?inicio=2025-12-30&fim=2027-12-30&importancia=ALTA
+        name: (ERRO 400)Consultar entre periodos com importancia
+        meta:
+          id: req_8149176bb625418cb54ffebd8743be0a
+          created: 1798727031483
+          modified: 1798727115638
+          isPrivate: false
+          description: ""
+          sortKey: -1798649106660.9375
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos/1
+        name: Consultar por id
+        meta:
+          id: req_2555c6a1ce8a4d0ab42b80971df46d13
+          created: 1798727153589
+          modified: 1798727288083
+          isPrivate: false
+          description: ""
+          sortKey: -1798704754819.5
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos/999
+        name: (ERRO 404) Consultar por id inexistente
+        meta:
+          id: req_f2374f4375274ecbbda485d4befac14a
+          created: 1798727186200
+          modified: 1798727541244
+          isPrivate: false
+          description: ""
+          sortKey: -1798643806811.3125
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos/999
+        name: (ERRO 404) Mudando Evento por id inexistente
+        meta:
+          id: req_e06a856b84d14268982e4db161df1e9a
+          created: 1798727220278
+          modified: 1798727539540
+          isPrivate: false
+          description: ""
+          sortKey: -1798643806786.3125
+        method: PUT
+        body:
+          mimeType: application/json
+          text: >-
+            {
+            	"acontecimento":"Ano novo de 2027 do Nicholas",
+            	"descricao": "Virada do ano de 2026 para 2027 e ele está com afinco fazendo o trabalho para entregar dia 6/1",
+            	"data":"2026-12-31",
+            	"localizacao": "Bangu, Rio de Janiero, Brasil",
+            	"importancia": "ALTA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos/999
+        name: (ERRO 404) Deletar por id inexistente
+        meta:
+          id: req_fc349aa5a93345e886a8ec14de1fcbe7
+          created: 1798727516423
+          modified: 1798727537925
+          isPrivate: false
+          description: ""
+          sortKey: -1798643806736.3125
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos/2
+        name: Mudando Evento
+        meta:
+          id: req_40fbbad50d3b4fa0a10b8b396a63fd6e
+          created: 1798727872055
+          modified: 1798727894394
+          isPrivate: false
+          description: ""
+          sortKey: -1798715354468.75
+        method: PUT
+        body:
+          mimeType: application/json
+          text: >-
+            {
+              "acontecimento": "Queda do Muro de Berlim",
+              "descricao": "Abertura da fronteira entre Berlim Oriental e Ocidental, marco do fim da Guerra Fria.",
+              "data": "1989-11-09",
+              "localizacao": "Berlim, Alemanha",
+              "importancia": "CRITICA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/eventos/2
+        name: Deletar por id
+        meta:
+          id: req_a810ef0080db47468cba7bb7bbbeb564
+          created: 1798727916293
+          modified: 1798727924248
+          isPrivate: false
+          description: ""
+          sortKey: -1798699454994.875
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
 cookieJar:
   name: Default Jar
   meta:
-    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    id: jar_4f7d67310f8646f79f99e9a0d345892c
     created: 1798577491151
     modified: 1798577491151
 environments:
   name: Base Environment
   meta:
-    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    id: env_8c42055245ef48caa7bf9c8b91deb8e7
     created: 1798577491130
     modified: 1798577491130
     isPrivate: false

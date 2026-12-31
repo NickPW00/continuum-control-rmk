@@ -8,7 +8,7 @@ import jakarta.validation.constraints.Size;
 import java.time.LocalDate;
 
 public record EventoHistoricoRequest(
-        @NotBlank String acontecimento,
+        @NotBlank @Size(max = 255)String acontecimento,
         @NotBlank @Size(max = 255) String descricao,
         @NotNull LocalDate data,
         @NotBlank @Size(max = 255)String localizacao,
