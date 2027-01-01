@@ -1,4 +1,6 @@
 spring:
+  profiles:
+    active: ${PROFILE:dev}
   application:
     name: continuum-control
   jpa:
@@ -8,3 +10,6 @@ spring:
     url: jdbc:postgresql://${CC_DB_HOST:localhost}:${CC_DB_PORTA:5432}/cc-db
     username: ${CC_DB_USUARIO:cc}
     password: ${CC_DB_SENHA:cc}
+
+carga:
+  senha-padrao-usuario: ${SENHA_PADRAO_USUARIO:Teste123}
