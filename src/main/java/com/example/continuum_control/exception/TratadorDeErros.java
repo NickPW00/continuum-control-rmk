@@ -3,8 +3,7 @@ package com.example.continuum_control.exception;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
-import org.springframework.http.converter.HttpMessageNotReadableException;
-import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.springframework.security.access.AccessDeniedException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExceptionHandler;
@@ -25,6 +24,11 @@ public class TratadorDeErros extends ResponseEntityExceptionHandler {
     @ExceptionHandler(DataIntegrityViolationException.class)
     ProblemDetail tratarErrosBanco(DataIntegrityViolationException ex){
         return ProblemDetail.forStatusAndDetail(HttpStatus.CONFLICT, "Restrição violada pela requisição.");
+    }
+
+    @ExceptionHandler(AccessDeniedException.class)
+    ProblemDetail tratarAcessoNaoAutorizado(Exception ex){
+        return ProblemDetail.forStatusAndDetail(HttpStatus.FORBIDDEN, "Ação não autorizada.");
     }
 
     @ExceptionHandler(Exception.class)

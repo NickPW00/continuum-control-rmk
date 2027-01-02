@@ -8,6 +8,7 @@ import jakarta.validation.Valid;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
@@ -45,6 +46,7 @@ public class EventoHistoricoController {
         return service.listarTodos(inicio, fim, importancia);
     }
 
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR', 'SUPERVISOR', 'OPERADOR')")
     @PostMapping
     public ResponseEntity<EventoHistoricoResponse> criar(@Valid @RequestBody EventoHistoricoRequest request){
         EventoHistoricoResponse criado = service.criar(request);
@@ -52,11 +54,13 @@ public class EventoHistoricoController {
         return ResponseEntity.created(endereco).body(criado);
     }
 
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR', 'SUPERVISOR', 'OPERADOR')")
     @PutMapping("/{id}")
     public EventoHistoricoResponse editar(@Valid @RequestBody EventoHistoricoRequest request, @PathVariable Long id){
         return service.editar(request, id);
     }
 
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR', 'SUPERVISOR', 'OPERADOR')")
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> remover(@PathVariable Long id){
         service.remover(id);

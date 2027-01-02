@@ -9,6 +9,7 @@ import com.example.continuum_control.service.AgenteService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
@@ -42,6 +43,7 @@ public class AgenteController {
         return service.listarTodos(especialidade, situacao);
     }
 
+    @PreAuthorize("hasRole('ADMINISTRADOR')")
     @PostMapping
     public ResponseEntity<AgenteResponse> criar(@Valid @RequestBody AgenteRequest request){
         AgenteResponse criado = service.criar(request);
@@ -49,16 +51,19 @@ public class AgenteController {
         return ResponseEntity.created(endereco).body(criado); // Created faz mostrar codigo 201 e o endereco mostra o location
     }
 
+    @PreAuthorize("hasRole('ADMINISTRADOR')")
     @PutMapping("/{id}")
     public AgenteResponse editar(@Valid @RequestBody AgenteRequest request, @PathVariable Long id){
         return service.editar(request, id);
     }
 
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR', 'SUPERVISOR')")
     @PatchMapping("/{id}/situacao")
     public AgenteResponse alterarSituacao(@Valid @RequestBody NovaSituacaoRequest request, @PathVariable Long id) {
         return service.alterarSituacao(request, id);
     }
 
+    @PreAuthorize("hasRole('ADMINISTRADOR')")
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> remover(@PathVariable Long id){
         service.remover(id);
